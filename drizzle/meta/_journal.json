@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766984742951,
+      "tag": "0000_married_dreadnoughts",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1766984877253,
+      "tag": "0001_jazzy_boomerang",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1766989979860,
+      "tag": "0002_worthless_starjammers",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1766991994297,
+      "tag": "0003_illegal_rhino",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1766993986214,
+      "tag": "0004_youthful_scorpion",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1766998064739,
+      "tag": "0005_ordinary_lake",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1766999025544,
+      "tag": "0006_parallel_madame_hydra",
+      "breakpoints": true
+    }
+  ]
+}

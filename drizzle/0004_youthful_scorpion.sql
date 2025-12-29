@@ -1,0 +1,1 @@
+ALTER TABLE `externalItems` ADD `completed` int DEFAULT 0 NOT NULL;
